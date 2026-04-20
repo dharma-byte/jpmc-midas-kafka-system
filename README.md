@@ -50,6 +50,7 @@ Balance Controller
 
 ### 1. Start Incentive API
 ```bash
+Git Bash:
 cd services
 java -jar transaction-incentive-api.jar
 
